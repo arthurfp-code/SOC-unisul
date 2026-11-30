@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UI Kit | SOC-unisul</title>
+  <link rel="stylesheet" href="prototipo/app.css">
+  <style>:focus-visible{outline:3px solid #0b5fcc;outline-offset:2px}</style>
+  <style>
+    .amostra {
+      background: #fff;
+      border: 1px solid #d9d7ce;
+      padding: 18px 20px;
+      margin-top: 12px;
+    }
+    .amostra h2 {
+      font-family: var(--mono);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--tinta-media);
+      margin: 0 0 12px;
+      border-bottom: 1px dotted #a9a69a;
+      padding-bottom: 8px;
+    }
+    .linha-amostra {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+    .paleta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+    .cor {
+      border: 1px solid #d9d7ce;
+      padding: 10px;
+      font-family: var(--mono);
+      font-size: 12px;
+      background: #fff;
+    }
+    .cor .quadrado {
+      height: 44px;
+      border: 1px solid rgba(0,0,0,.15);
+      margin-bottom: 8px;
+    }
+    .exemplo-tabela { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .exemplo-tabela td { border-bottom: 1px solid #d9d7ce; padding: 8px 10px; }
+  </style>
+</head>
+<body>
+  <header class="cabecalho">
+    <a class="marca" href="prototipo/index.html">SOC-unisul <span>PAINEL DE ALERTAS</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="prototipo/index.html">Visão geral</a>
+      <a href="prototipo/alertas.html">Alertas</a>
+      <a href="ui-kit.html" aria-current="page">UI Kit</a>
+    </nav>
+  </header>
+
+  <main class="pagina">
+    <h1>UI Kit</h1>
+    <p class="subtitulo">Componentes do protótipo, com os estados de cada um. É a referência para montar as telas e para o teste de usabilidade: se um componente novo não estiver aqui, ele não entra no protótipo sem decisão registrada.</p>
+
+    <section class="amostra">
+      <h2>1. Cores</h2>
+      <div class="paleta">
+        <div class="cor"><div class="quadrado" style="background:#f1f2f4"></div>Fundo<br>#f1f2f4</div>
+        <div class="cor"><div class="quadrado" style="background:#ffffff"></div>Superfície<br>#ffffff</div>
+        <div class="cor"><div class="quadrado" style="background:#1b1b18"></div>Tinta<br>#1b1b18</div>
+        <div class="cor"><div class="quadrado" style="background:#14453d"></div>Acento<br>#14453d</div>
+        <div class="cor"><div class="quadrado" style="background:#a4261c"></div>Severidade Alta<br>#a4261c</div>
+        <div class="cor"><div class="quadrado" style="background:#8a5a00"></div>Severidade Média<br>#8a5a00</div>
+        <div class="cor"><div class="quadrado" style="background:#4f5a63"></div>Severidade Baixa<br>#4f5a63</div>
+        <div class="cor"><div class="quadrado" style="background:#1e6b3a"></div>Resolvido<br>#1e6b3a</div>
+      </div>
+      <p class="subtitulo" style="margin-top:12px;margin-bottom:0">Texto de corpo sobre fundo: contraste 15,4:1 (WCAG 2.2 AA exige 4,5:1). Nenhum estado depende só da cor: severidade e estado sempre têm palavra escrita.</p>
+    </section>
+
+    <section class="amostra">
+      <h2>2. Tipografia</h2>
+      <p style="font-family:var(--serif);font-size:30px;margin:4px 0">Título em Georgia, serifa.</p>
+      <p style="font-family:var(--sans);font-size:15px;margin:4px 0">Corpo e controles em system-ui, sans-serif.</p>
+      <p style="font-family:var(--mono);font-size:14px;margin:4px 0">Dados, identificadores e horários em monoespaçada: ALT-0001, 12/11/2026 14:35</p>
+      <p class="subtitulo" style="margin-bottom:0">Serifa nos títulos dá leitura editorial; sans na interface mantém os controles familiares; mono nos dados alinha colunas numéricas.</p>
+    </section>
+
+    <section class="amostra">
+      <h3>3. Botões</h3>
+      <div class="linha-amostra">
+        <button class="botao primario" type="button">Primário</button>
+        <button class="botao" type="button">Secundário</button>
+        <a class="botao fantasma" href="#">Fantasma</a>
+        <span class="subtitulo" style="margin:0">Primário só para a ação principal da tela (aplicar filtros, marcar em análise).</span>
+      </div>
+      <div class="linha-amostra">
+        <span class="botao" style="opacity:.5;cursor:not-allowed" aria-disabled="true">Desabilitado</span>
+        <span class="subtitulo" style="margin:0">Desabilitado mantém o rótulo legível e não usa só opacidade como sinal: texto acompanha.</span>
+      </div>
+    </section>
+
+    <section class="amostra">
+      <h2>4. Etiquetas de severidade e estado</h2>
+      <div class="linha-amostra">
+        <span class="etiqueta alta">Alta</span>
+        <span class="etiqueta media">Média</span>
+        <span class="etiqueta baixa">Baixa</span>
+        <span class="etiqueta aberto">Aberto</span>
+        <span class="etiqueta analise">Em análise</span>
+        <span class="etiqueta resolvido">Resolvido</span>
+      </div>
+      <p class="subtitulo" style="margin-bottom:0">Alta e Aberto são os únicos com fundo escuro ou borda forte: são o que a tarefa de triagem procura primeiro.</p>
+    </section>
+
+    <section class="amostra">
+      <h2>5. Campos e filtros</h2>
+      <div class="linha-amostra" style="align-items:flex-end">
+        <div class="campo">
+          <label for="kit-pesquisa">Pesquisar</label>
+          <input id="kit-pesquisa" type="search" placeholder="Ex.: ALT-0001 ou srv-app">
+        </div>
+        <div class="campo">
+          <label for="kit-sev">Severidade</label>
+          <select id="kit-sev">
+            <option>Todas</option>
+            <option>Alta</option>
+            <option>Média</option>
+            <option>Baixa</option>
+          </select>
+        </div>
+        <button class="botao primario" type="button">Aplicar filtros</button>
+      </div>
+      <div class="chips" style="border-top:0;padding-top:0;margin-top:10px">
+        <span class="rotulo-chips">Filtros aplicados:</span>
+        <button class="chip" type="button" aria-label="Remover filtro: Severidade Alta"><span>Severidade: Alta</span><span class="x" aria-hidden="true">✕</span></button>
+        <button class="chip" type="button" aria-label="Remover filtro: Estado Aberto"><span>Estado: Aberto</span><span class="x" aria-hidden="true">✕</span></button>
+      </div>
+      <p class="subtitulo" style="margin-bottom:0">Chip é botão de verdade, com rótulo acessível “Remover filtro: …”. Tab até ele, Enter remove.</p>
+    </section>
+
+    <section class="amostra">
+      <h2>6. Estados da lista</h2>
+      <div class="estado-caixa" style="margin-bottom:10px">
+        <h3>Carregando alertas…</h3>
+        <p>Filtros continuam visíveis enquanto a consulta roda.</p>
+        <div class="esqueleto-linha"></div>
+        <div class="esqueleto-linha curta"></div>
+      </div>
+      <div class="estado-caixa" style="margin-bottom:10px" role="alert">
+        <h3>Não foi possível carregar os alertas</h3>
+        <p>A consulta falhou antes de retornar os registros. Seus filtros continuam aplicados.</p>
+        <button class="botao primario" type="button">Tentar novamente</button>
+      </div>
+      <div class="estado-caixa">
+        <h2>Nenhum alerta encontrado</h2>
+        <p>Filtros aplicados: Severidade Alta, Estado Resolvido. Retire um filtro para ampliar a lista.</p>
+        <button class="botao" type="button">Limpar filtros</button>
+      </div>
+      <p class="subtitulo" style="margin-bottom:0">Toda mensagem diz o que houve e oferece a ação seguinte.</p>
+    </section>
+
+    <section class="amostra">
+      <h3>7. Confirmação de ação</h3>
+      <div class="confirmacao visivel" style="position:static;transform:none;display:flex">
+        <span class="texto">Alerta ALT-0001 marcado como Em análise (ação simulada).</span>
+        <button type="button">Desfazer</button>
+      </div>
+      <p class="subtitulo" style="margin-top:12px;margin-bottom:0">Aparece por 5 segundos, com desfazer. Regra: ação simulada sempre tem volta.</p>
+    </section>
+
+    <section class="amostra">
+      <h2>8. Linha de tabela</h2>
+      <table class="exemplo-tabela">
+        <tr>
+          <td class="id"><a href="prototipo/detalhe.html?id=ALT-0001">ALT-0001</a></td>
+          <td>Tentativa de acesso suspeita detectada</td>
+          <td><span class="etiqueta alta">Alta</span></td>
+          <td><span class="etiqueta aberto">Aberto</span></td>
+          <td class="quando" style="white-space:nowrap">12/11/2026 14:35</td>
+        </tr>
+      </table>
+      <p class="subtitulo" style="margin-bottom:0">Identificador é o link. Em telas estreitas, colunas de estado e origem saem antes de apertar a principal.</p>
+    </section>
+
+    <p class="rodape">UI Kit da Sprint 4. Dados fictícios de demonstração.</p>
+  </main>
+</body>
+</html>
