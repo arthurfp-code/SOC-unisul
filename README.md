@@ -20,6 +20,14 @@ O trabalho é de **prototipação e experiência do usuário**. Os eventos e ind
 
 O fluxo principal é: **encontrar um alerta de alta severidade que esteja aberto, verificar qual ativo foi afetado e quando ocorreu e voltar para a lista**.
 
+## Como visualizar
+
+1. Baixe o repositório ou abra a pasta `04-superficie/prototipo/` no navegador, começando por `index.html`.
+2. O protótipo é navegável: visão geral → lista com filtros → detalhe do alerta → retorno com filtros preservados.
+3. Na página **Alertas**, a barra "Demonstração de estados" mostra carregamento, erro e lista vazia.
+4. Os componentes e estados estão no [UI Kit](04-superficie/ui-kit.html), e as decisões em [síntese de decisões](04-superficie/sintese-decisoes.md).
+5. Não é preciso servidor nem instalação: é HTML, CSS e JavaScript puro, com dados fictícios.
+
 ## Equipe
 
 Rafael, Matheus, Juan e Arthur.
@@ -38,6 +46,12 @@ A elaboração do trabalho contou com colaboração da equipe, conforme informad
 | [Cenários e estados da interação](02-estrutura/cenarios-e-estados.md) | Sprint 2 — cenários, feedbacks e preparação do teste |
 | [Wireframes](03-esqueleto/wireframes/index.html) | Sprint 3 — telas de baixa fidelidade em HTML |
 | [Avaliação exploratória](03-esqueleto/avaliacao-exploratoria.md) | Sprint 3 — inspeção heurística e melhorias |
+| [Protótipo de alta fidelidade](04-superficie/prototipo/index.html) | Sprint 4 — telas navegáveis com dados fictícios |
+| [UI Kit](04-superficie/ui-kit.html) | Sprint 4 — componentes e estados |
+| [Guia visual](04-superficie/guia-visual.md) | Sprint 4 — paleta, tipografia e padrões |
+| [Síntese das decisões](04-superficie/sintese-decisoes.md) | Sprint 4 — decisões de design justificadas |
+| [Teste de usabilidade — 26/11](evidencias/teste-usabilidade-2026-11-26.md) | Sprint 4 — 2 participantes e melhorias incorporadas |
+| [Plano da apresentação](apresentacao/plano-apresentacao.md) | Entrega final — roteiro de 10 minutos |
 
 ## Acompanhamento
 
