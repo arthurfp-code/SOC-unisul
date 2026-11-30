@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visão geral | SOC-unisul</title>
+  <link rel="stylesheet" href="app.css">
+  <style>:focus-visible{outline:3px solid #0b5fcc;outline-offset:2px}</style>
+</head>
+<body>
+  <header class="cabecalho">
+    <a class="marca" href="index.html">SOC-unisul <span>PAINEL DE ALERTAS</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="index.html" aria-current="page">Visão geral</a>
+      <a href="alertas.html">Alertas</a>
+      <a href="../ui-kit.html">UI Kit</a>
+    </nav>
+  </header>
+
+  <main class="pagina">
+    <h1>Visão geral</h1>
+    <p class="subtitulo">Resumo dos alertas do período, para quem abre o painel no início do turno. Os números abrem a lista já filtrada.</p>
+    <span class="aviso-demo">Dados de demonstração: nenhum evento real é monitorado por este protótipo.</span>
+
+    <div class="grade-indicadores">
+      <a class="indicador" href="alertas.html">
+        <div class="rotulo">Alertas no período</div>
+        <div class="valor" id="ind-total">…</div>
+        <div class="rodape-ind"><span data-periodo>…</span><span class="seta">ver lista</span></div>
+      </a>
+      <a class="indicador" href="alertas.html?sev=Alta">
+        <div class="rotulo">Alta severidade</div>
+        <div class="valor" id="ind-alta">…</div>
+        <div class="rodape-ind"><span data-periodo>…</span><span class="seta">ver lista</span></div>
+      </a>
+      <a class="indicador" href="alertas.html?est=Aberto">
+        <div class="rotulo">Abertos</div>
+        <div class="valor" id="ind-abertos">…</div>
+        <div class="rodape-ind"><span data-periodo>…</span><span class="seta">ver lista</span></div>
+      </a>
+      <a class="indicador" href="alertas.html?est=Em%20an%C3%A1lise">
+        <div class="rotulo">Em análise</div>
+        <div class="valor" id="ind-analise">…</div>
+        <div class="rodape-ind"><span data-periodo>…</span><span class="seta">ver lista</span></div>
+      </a>
+    </div>
+
+    <section class="painel" aria-labelledby="titulo-distribuicao">
+      <h2 id="titulo-distribuicao">Distribuição por severidade</h2>
+      <p class="meta">Período <span data-periodo>…</span>. Valores em texto, não só em cor</p>
+
+      <div class="barra-item alta" data-barra="Alta">
+        <span class="nome">Alta</span>
+        <span class="trilho"><span class="preenchimento" style="width:100%"></span></span>
+        <span class="quantidade">…</span>
+      </div>
+      <div class="barra-item media" data-barra="Média">
+        <span class="nome">Média</span>
+        <span class="trilho"><span class="preenchimento" style="width:50%"></span></span>
+        <span class="quantidade">…</span>
+      </div>
+      <div class="barra-item baixa" data-barra="Baixa">
+        <span class="nome">Baixa</span>
+        <span class="trilho"><span class="preenchimento" style="width:50%"></span></span>
+        <span class="quantidade">…</span>
+      </div>
+
+      <p class="subtitulo" style="margin-top:14px;margin-bottom:0">
+        Clique em um indicador ou use <a href="alertas.html">Alertas</a> para filtrar a lista e consultar o evento detalhado.
+      </p>
+    </section>
+  </main>
+
+  <footer class="rodape">Protótipo acadêmico de IHC &amp; UX. Dados fictícios de demonstração.</footer>
+
+  <script src="dados.js"></script>
+  <script src="app.js"></script>
+  <script>iniciarDashboard();</script>
+</body>
+</html>

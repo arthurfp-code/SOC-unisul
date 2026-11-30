@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detalhe do alerta | SOC-unisul</title>
+  <link rel="stylesheet" href="app.css">
+  <style>:focus-visible{outline:3px solid #0b5fcc;outline-offset:2px}</style>
+</head>
+<body>
+  <header class="cabecalho">
+    <a class="marca" href="index.html">SOC-unisul <span>PAINEL DE ALERTAS</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="index.html">Visão geral</a>
+      <a href="alertas.html" aria-current="page">Alertas</a>
+      <a href="../ui-kit.html">UI Kit</a>
+    </nav>
+  </header>
+
+  <main class="pagina">
+    <a class="botao fantasma" id="voltar-lista" href="alertas.html">← Voltar para a lista (filtros mantidos)</a>
+
+    <div class="detalhe-cabeca">
+      <h1 id="detalhe-id">ALT-0001</h1>
+      <span class="etiqueta alta" id="detalhe-sev">Alta</span>
+      <span class="etiqueta aberto" id="detalhe-est">Aberto</span>
+    </div>
+    <p class="subtitulo" id="detalhe-titulo">Carregando…</p>
+
+    <div class="ficha" id="ficha">
+      <div class="linha">
+        <span class="rotulo">Ativo afetado</span>
+        <span class="valor" id="campo-ativo">…</span>
+      </div>
+      <div class="linha">
+        <span class="rotulo">Horário do evento</span>
+        <span class="valor dado" id="campo-horario">…</span>
+      </div>
+      <div class="linha">
+        <span class="rotulo">Origem</span>
+        <span class="valor dado" id="campo-origem">…</span>
+      </div>
+      <div class="linha">
+        <span class="rotulo">Estado</span>
+        <span class="valor" id="campo-estado">…</span>
+      </div>
+      <div class="linha">
+        <span class="rotulo">Descrição</span>
+        <span class="valor" id="campo-descricao">…</span>
+      </div>
+    </div>
+
+    <div class="acoes-linha">
+      <button class="botao primario" type="button" id="marcar-analise">Marcar em análise</button>
+      <a class="botao" href="alertas.html" id="voltar-lista-2">Voltar para a lista</a>
+      <span class="aviso-acoes">Ação simulada: não altera nenhum sistema real.</span>
+    </div>
+
+    <p class="subtitulo" style="margin-top:22px">
+      Os campos <b>Ativo afetado</b> e <b>Horário do evento</b> usam os mesmos termos da tarefa de triagem.
+      Ao voltar, os filtros aplicados na lista continuam na tela.
+    </p>
+  </main>
+
+  <footer class="rodape">Protótipo acadêmico de IHC &amp; UX. Dados fictícios de demonstração.</footer>
+
+  <div class="confirmacao" id="confirmacao" role="status" aria-live="polite">
+    <span class="texto">…</span>
+    <button type="button">Desfazer</button>
+  </div>
+
+  <script src="dados.js"></script>
+  <script src="app.js"></script>
+  <script>
+    iniciarDetalhe();
+    document.getElementById("voltar-lista-2").href = document.getElementById("voltar-lista").href;
+  </script>
+</body>
+</html>

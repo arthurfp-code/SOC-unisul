@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alertas | SOC-unisul</title>
+  <link rel="stylesheet" href="app.css">
+  <style>:focus-visible{outline:3px solid #0b5fcc;outline-offset:2px}</style>
+</head>
+<body>
+  <header class="cabecalho">
+    <a class="marca" href="index.html">SOC-unisul <span>PAINEL DE ALERTAS</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="index.html">Visão geral</a>
+      <a href="alertas.html" aria-current="page">Alertas</a>
+      <a href="../ui-kit.html">UI Kit</a>
+    </nav>
+  </header>
+
+  <main class="pagina">
+    <h1>Alertas</h1>
+    <p class="subtitulo">Lista de eventos fictícios. Filtre por severidade e estado, pesquise por identificador ou texto e abra o registro para consultar o ativo e o horário.</p>
+    <span class="aviso-demo">Horário de Brasília (UTC-3). Dados de demonstração.</span>
+
+    <form class="filtros" id="form-filtros">
+      <fieldset>
+        <legend>Pesquisa e filtros</legend>
+
+        <div class="campo">
+          <label for="pesquisa">Pesquisar</label>
+          <input id="pesquisa" name="q" type="search" placeholder="Ex.: ALT-0001 ou srv-app">
+        </div>
+
+        <div class="campo">
+          <label for="severidade">Severidade</label>
+          <select id="severidade" name="sev">
+            <option value="">Todas</option>
+            <option value="Alta">Alta</option>
+            <option value="Média">Média</option>
+            <option value="Baixa">Baixa</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="estado">Estado</label>
+          <select id="estado" name="est">
+            <option value="">Todos</option>
+            <option value="Aberto">Aberto</option>
+            <option value="Em análise">Em análise</option>
+            <option value="Resolvido">Resolvido</option>
+          </select>
+        </div>
+
+        <button class="botao primario" type="submit">Aplicar filtros</button>
+      </fieldset>
+
+      <div class="chips" id="chips" hidden></div>
+    </form>
+
+    <p class="contagem" id="contagem" role="status" aria-live="polite">Carregando alertas…</p>
+
+    <div class="legenda-estados">
+      <b>Estados:</b> Aberto = ainda não tratado · Em análise = alguém está avaliando · Resolvido = tratamento concluído.
+    </div>
+
+    <div id="area-resultados"></div>
+
+    <p class="subtitulo" style="margin-top:14px">
+      O período exibido aqui é o mesmo dos indicadores da <a href="index.html">visão geral</a>: 08/11 a 12/11/2026.
+    </p>
+
+    <div class="demo-barra" id="demo-barra">
+      <span>Demonstração de estados:</span>
+      <button type="button" data-estado="normal">Lista normal</button>
+      <button type="button" data-estado="carregando">Carregamento</button>
+      <button type="button" data-estado="erro">Erro de consulta</button>
+      <button type="button" data-estado="vazio">Sem resultados</button>
+    </div>
+  </main>
+
+  <footer class="rodape">Protótipo acadêmico de IHC &amp; UX. Dados fictícios de demonstração.</footer>
+
+  <script src="dados.js"></script>
+  <script src="app.js"></script>
+  <script>iniciarLista();</script>
+</body>
+</html>
