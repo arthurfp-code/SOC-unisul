@@ -61,4 +61,5 @@ A elaboração do trabalho contou com colaboração da equipe, conforme informad
 - [Issue #4 — Fluxo da tarefa prioritária](https://github.com/arthurfp-code/SOC-unisul/issues/4)
 - [Issue #5 — Cenários, estados e feedbacks](https://github.com/arthurfp-code/SOC-unisul/issues/5)
 - [Issue #6 — Wireframes e avaliação](https://github.com/arthurfp-code/SOC-unisul/issues/6)
+- [Issue #7 — Sprint 4: superfície e validação](https://github.com/arthurfp-code/SOC-unisul/issues/7)
 - [Issues abertas do projeto](https://github.com/arthurfp-code/SOC-unisul/issues)
