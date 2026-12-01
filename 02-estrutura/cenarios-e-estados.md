@@ -12,10 +12,10 @@
 
 **Caminho esperado:**
 
-1. Abre a visão geral e lê os indicadores do período "Últimas 24 horas".
+1. Abre a visão geral e lê os indicadores do período "08/11 a 12/11/2026".
 2. Clica em "Ver alertas" e aguarda a lista carregar.
 3. Aplica os filtros: Severidade "Alta" e Estado "Aberto". Os chips "Alta" e "Aberto" aparecem acima dos resultados.
-4. Confere a contagem "6 alertas encontrados" e escolhe o registro mais recente, ALT-0001.
+4. Confere a contagem "5 alertas encontrados" e escolhe o registro mais recente, ALT-0001.
 5. Na tela de detalhes, lê as linhas "Ativo afetado" (srv-app-03) e "Horário do evento" (12/11/2026 14:35).
 6. Clica em "Voltar para a lista" e encontra os mesmos filtros ainda aplicados.
 
@@ -38,12 +38,12 @@
 
 **Caminho esperado:**
 
-1. Abre a visão geral e lê o bloco "Alta severidade: 14 — Últimas 24 horas".
+1. Abre a visão geral e lê o bloco "Alta severidade: 6 — 08/11 a 12/11/2026".
 2. Confere a barra de distribuição, que repete o valor em texto ao lado do rótulo.
 3. Clica no bloco "Alta severidade", que leva à lista já filtrada por Severidade "Alta".
 4. Ajusta o estado para "Aberto" e confere a contagem correspondente.
 5. Abre um registro para conferir ativo e horário, confirmando a relação entre o indicador e a lista.
-6. Volta para a visão geral pelo botão "Voltar para a visão geral".
+6. Volta para a lista com os filtros mantidos e usa a navegação do cabeçalho para abrir a visão geral.
 
 **Condição de sucesso:** Diego explica corretamente o período e a quantidade de alertas de alta severidade e localiza a lista correspondente, sem interpretar os números fora do período indicado.
 
@@ -51,7 +51,7 @@
 
 | Dificuldade | Tratamento na interface |
 | --- | --- |
-| Número sem período de referência | Todo indicador mostra "Últimas 24 horas" no mesmo bloco |
+| Número sem período de referência | Todo indicador mostra "08/11 a 12/11/2026" no mesmo bloco |
 | Indicador diferente da lista | Clique no indicador abre a lista já com o filtro aplicado, evitando contagem manual |
 | Gráfico sem valores | Barras com rótulo e número em texto (RUA08) |
 
@@ -61,13 +61,13 @@
 | --- | --- | --- | --- |
 | Carregamento | Abrir a lista ou alterar filtro | Blocos em esqueleto na área da lista e texto "Carregando alertas…" | Aguarda; nenhum clique necessário |
 | Carregamento com navegação liberada | Troca de filtro com lista já aberta | Chips de filtro atualizados antes da tabela | A pessoa pode remover um chip enquanto carrega |
-| Erro de consulta | Falha simulada na rede | "Não foi possível carregar os alertas. Verifique a conexão e tente novamente." | Botão "Tentar novamente" |
-| Erro na pesquisa | Falha simulada ao buscar | "Não foi possível concluir a pesquisa. Tente de novo." | Botão "Tentar novamente" mantém o termo digitado |
+| Erro de consulta | Falha simulada na rede | "Não foi possível carregar os alertas. Seus filtros continuam aplicados." | Botão "Tentar novamente" |
+| Erro na pesquisa | Falha simulada ao buscar | "Não foi possível carregar os alertas. Seus filtros continuam aplicados." | Botão "Tentar novamente" mantém os filtros |
 | Sucesso com resultados | Consulta com registros | "12 alertas encontrados" e tabela com severidade, estado, ativo e horário | Selecionar um registro |
-| Sem resultados | Filtros ou pesquisa sem correspondência | "Nenhum alerta encontrado com os filtros aplicados: Alta, Aberto." | Botão "Limpar filtros" |
-| Sucesso sem correspondência na pesquisa | Pesquisa por ID inexistente | "Nenhum alerta corresponde a ALT-9999." | Botão "Limpar pesquisa" |
-| Confirmação de ação | Marcar alerta como "Em análise" | Aviso "Alerta ALT-0001 marcado como Em análise." | "Desfazer" por 5 segundos |
-| Confirmação de limpeza | Limpar filtros com lista vazia | "Filtros removidos. Mostrando 48 alertas." | Continua na lista completa |
+| Sem resultados | Filtros ou pesquisa sem correspondência | "Nenhum alerta encontrado. Filtros aplicados: Severidade Alta, Estado Resolvido." | Botão "Limpar filtros" |
+| Sucesso sem correspondência na pesquisa | Pesquisa por ID inexistente | "Nenhum alerta encontrado. Filtros aplicados: pesquisa ALT-9999." | Botão "Limpar filtros" |
+| Confirmação de ação | Marcar alerta como "Em análise" | Aviso "Alerta ALT-0001 marcado como Em análise (ação simulada)." | "Desfazer" por 5 segundos |
+| Confirmação de limpeza | Limpar filtros com lista vazia | Filtros removidos; a lista volta a mostrar os 12 alertas do período | Continua na lista completa |
 | Retorno ao contexto | Voltar dos detalhes | Lista restaurada com chips e contagem anteriores | Repetir ou encerrar a tarefa |
 
 ### Regras de escrita das mensagens

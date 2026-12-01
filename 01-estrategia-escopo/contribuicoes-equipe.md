@@ -53,4 +53,18 @@ A publicação dos arquivos continuou sendo feita pela mesma conta do GitHub usa
 - Revisão dos wireframes: Matheus, com comentários sobre rótulos e mensagens de erro.
 - Avaliação exploratória de 19/11: Rafael, Arthur e Matheus; Juan revisou o registro.
 
+## Participação na Sprint 4 e na entrega final
+
+Como nas sprints anteriores, o envio ao GitHub foi feito pela conta centralizada de Rafael. A divisão abaixo registra quem elaborou e quem revisou cada parte, combinada no encontro de 26/11 e confirmada na preparação da apresentação.
+
+| Artefato | Executor | Revisor | Evidência |
+| --- | --- | --- | --- |
+| Protótipo de alta fidelidade (`04-superficie/prototipo/`) | Rafael | Matheus | [6270e66](https://github.com/arthurfp-code/SOC-unisul/commit/6270e66ce4991f3ba422ab88059896bf0a0e956a) |
+| UI Kit, guia visual e síntese de decisões | Matheus | Juan | [009b0ea](https://github.com/arthurfp-code/SOC-unisul/commit/009b0ea1fd2f09622f418e79c5de192f93ed0b9b) |
+| Teste de usabilidade com participantes externos | Juan | Arthur | [39af820](https://github.com/arthurfp-code/SOC-unisul/commit/39af820b11179f0bebf80d4ad2659c9e9b1f9c25) |
+| README e plano da apresentação | Arthur | Rafael | [9def545](https://github.com/arthurfp-code/SOC-unisul/commit/9def5458831f6e9358e38a2526eda8d355332809) |
+
+- Todas as melhorias do teste de 26/11 passaram por revisão da equipe antes de entrar no protótipo.
+- A apresentação final tem falas distribuídas e todos os integrantes preparados para explicar uma decisão ou contribuição.
+
 

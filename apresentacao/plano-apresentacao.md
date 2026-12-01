@@ -22,7 +22,7 @@
 | Por que sem backend? | A UC cobra processo de design; implementação integral não é exigida | README, seção "Sobre o projeto" |
 | Como sabem que o filtro funciona? | Filtros na URL, chips removíveis, contagem por `aria-live` | Síntese, decisão 1 |
 | O que o teste mudou de verdade? | Indicador virou link, período unificado, legenda de estados, chip acessível | Registro do teste, tabela de melhorias |
-| Acessibilidade? | Contraste 15,5:1, foco visível, estado sempre com palavra, sem emoji | Guia visual |
+| Acessibilidade? | Contraste 15,4:1, foco visível, estado sempre com palavra, sem emoji | Guia visual |
 | Quem fez o quê? | Tabela executor/revisor por issue, commits na mesma conta | contribuicoes-equipe.md |
 
 ## Combinações de última hora
